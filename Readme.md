@@ -1,2 +1,3 @@
-This are all FUN CLI stuffs !
-
+_____________________________
+>This are all FUN CLI stuffs< 
+-----------------------------
